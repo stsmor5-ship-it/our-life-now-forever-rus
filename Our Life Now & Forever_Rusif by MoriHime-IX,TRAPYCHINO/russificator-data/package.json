@@ -1,0 +1,88 @@
+{
+ "format": 1,
+ "app": "Русификатор игр",
+ "app_version": "2.6.0",
+ "created": "2026-12-02 16:36",
+ "game": {
+  "title": "Our Life Now & Forever",
+  "folder": "Our Life Now & Forever",
+  "exe": "OurLifeNF.exe",
+  "engine": "renpy",
+  "engine_title": "Ren'Py",
+  "details": "скрипты .rpy/.rpyc в game/; архивы .rpa; дистрибутив Ren'Py (lib/renpy)",
+  "version": ""
+ },
+ "method": "files",
+ "translator": "нейросеть на ПК (gemma4-12b)",
+ "stats": {
+  "total": 37148,
+  "translated": 36508
+ },
+ "credit": false,
+ "created_paths": [
+  "game/russificator_tl.json",
+  "game/russificator",
+  "game/zz_russificator.rpy"
+ ],
+ "files": [
+  {
+   "path": "game/russificator_tl.json",
+   "size": 9222039
+  },
+  {
+   "path": "game/russificator/AveriaSerif-Bold-ru.ttf",
+   "size": 90936
+  },
+  {
+   "path": "game/russificator/AveriaSerif-BoldItalic-ru.ttf",
+   "size": 97196
+  },
+  {
+   "path": "game/russificator/AveriaSerif-Italic-ru.ttf",
+   "size": 96044
+  },
+  {
+   "path": "game/russificator/AveriaSerif-Regular-ru.ttf",
+   "size": 87428
+  },
+  {
+   "path": "game/russificator/Halogen-ru.ttf",
+   "size": 63580
+  },
+  {
+   "path": "game/russificator/OpenDyslexic-Bold-ru.ttf",
+   "size": 77928
+  },
+  {
+   "path": "game/russificator/OpenDyslexic-BoldItalic-ru.ttf",
+   "size": 160108
+  },
+  {
+   "path": "game/russificator/OpenDyslexic-Italic-ru.ttf",
+   "size": 136112
+  },
+  {
+   "path": "game/russificator/OpenDyslexic-Regular-ru.ttf",
+   "size": 79688
+  },
+  {
+   "path": "game/russificator/Quicksand-Bold-ru.ttf",
+   "size": 84072
+  },
+  {
+   "path": "game/russificator/Quicksand-Regular-ru.ttf",
+   "size": 84600
+  },
+  {
+   "path": "game/russificator/SourceHanSansLite-ru.ttf",
+   "size": 2909624
+  },
+  {
+   "path": "game/zz_russificator.rpy",
+   "size": 24007
+  }
+ ],
+ "patches": [],
+ "full": [],
+ "notes": []
+}
