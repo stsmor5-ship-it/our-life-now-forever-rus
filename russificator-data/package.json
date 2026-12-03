@@ -2,7 +2,7 @@
  "format": 1,
  "app": "Русификатор игр",
  "app_version": "2.6.0",
- "created": "2026-12-02 16:36",
+ "created": "2026-12-03 11:11",
  "game": {
   "title": "Our Life Now & Forever",
   "folder": "Our Life Now & Forever",
@@ -15,8 +15,8 @@
  "method": "files",
  "translator": "нейросеть на ПК (gemma4-12b)",
  "stats": {
-  "total": 37148,
-  "translated": 36508
+  "total": 38750,
+  "translated": 38162
  },
  "credit": false,
  "created_paths": [
@@ -27,7 +27,7 @@
  "files": [
   {
    "path": "game/russificator_tl.json",
-   "size": 9222039
+   "size": 9438554
   },
   {
    "path": "game/russificator/AveriaSerif-Bold-ru.ttf",
