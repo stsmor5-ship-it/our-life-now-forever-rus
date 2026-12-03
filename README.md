@@ -1,2 +1,3 @@
 # our-life-now-forever-rus
- «Бесплатный фанатский русификатор для Our Life Now &amp; Forever (Ren'Py). Перевод выполнен нейросетью Gemma4-e4b».
+«Бесплатный фанатский русификатор для Our Life Now & Forever (Ren'Py).
+Перевод выполнен нейросетью Gemma 4 12B (v1.2).»
