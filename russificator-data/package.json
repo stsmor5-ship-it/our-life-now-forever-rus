@@ -30,6 +30,54 @@
    "size": 9438554
   },
   {
+   "path": "game/gui/quickmenu/Auto.png",
+   "size": 9438555
+  },
+  {
+   "path": "game/gui/confirm/close_hover.png",
+   "size": 9438554
+  },
+  {
+   "path": "game/gui/quickmenu/Back.png",
+   "size": 9438554
+  },
+  {
+   "path": "game/gui/quickmenu/Info.png",
+   "size": 9438554
+  },
+  {
+   "path": "game/gui/quickmenu/Info2.png",
+   "size": 9438554
+  },
+  {
+   "path": "game/gui/quickmenu/Load.png",
+   "size": 9438554
+  },
+  {
+   "path": "game/gui/quickmenu/Menu.png",
+   "size": 9438554
+  },
+  {
+   "path": "game/gui/quickmenu/Pref.png",
+   "size": 9438554
+  },
+  {
+   "path": "game/gui/quickmenu/Quit.png",
+   "size": 9438554
+  },
+  {
+   "path": "game/gui/quickmenu/Save.png",
+   "size": 9438554
+  },
+  {
+   "path": "game/gui/quickmenu/Skip.png",
+   "size": 9438554
+  },
+  {
+   "path": "game/gui/quickmenu/Log.png",
+   "size": 9438554
+  },
+  {
    "path": "game/russificator/AveriaSerif-Bold-ru.ttf",
    "size": 90936
   },
